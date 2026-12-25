@@ -1,0 +1,1434 @@
+{
+  "id": "andrew-mochy-multiestilos",
+  "name": "Mochy Multiestilos",
+  "version": "1.0.0",
+  "description": "Oito temas coordenados para player, Home e Biblioteca; sem logotipos ou conteúdo de marca.",
+  "author": "Andrew",
+  "settings": [
+    {
+      "key": "theme",
+      "label": "Tema visual",
+      "description": "Uma escolha muda junto o player, a Home e a Biblioteca.",
+      "type": "select",
+      "default": "ytmusic",
+      "options": [
+        {
+          "value": "ytmusic",
+          "label": "YouTube Music inspired — Crimson",
+          "description": "Referência visual não oficial: YouTube Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "spotify",
+          "label": "Spotify inspired — Forest",
+          "description": "Referência visual não oficial: Spotify; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "apple",
+          "label": "Apple Music inspired — Rose",
+          "description": "Referência visual não oficial: Apple Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "amazon",
+          "label": "Amazon Music inspired — Azure",
+          "description": "Referência visual não oficial: Amazon Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "deezer",
+          "label": "Deezer inspired — Prism",
+          "description": "Referência visual não oficial: Deezer; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "tidal",
+          "label": "TIDAL inspired — Monochrome",
+          "description": "Referência visual não oficial: TIDAL; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "soundcloud",
+          "label": "SoundCloud inspired — Orange",
+          "description": "Referência visual não oficial: SoundCloud; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "qobuz",
+          "label": "Qobuz inspired — Editorial",
+          "description": "Referência visual não oficial: Qobuz; sem logotipo ou arte de marca."
+        }
+      ]
+    }
+  ],
+  "player": {
+    "name": "Multiestilos",
+    "background": {
+      "type": "blurredCover",
+      "blur": 36,
+      "dim": 0.32
+    },
+    "padding": 24,
+    "align": "center",
+    "blocks": [
+      {
+        "type": "column",
+        "when": "theme=ytmusic",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "MIX / NOW PLAYING",
+            "size": 11,
+            "color": "#FF6678",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "size": 0.76,
+            "corner": 24,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#CC321B2A",
+            "corner": 28,
+            "padding": 20,
+            "blocks": [
+              {
+                "type": "title",
+                "size": 28,
+                "weight": "bold",
+                "color": "#FFFFFFFF"
+              },
+              {
+                "type": "artist",
+                "size": 16,
+                "color": "#FF6678"
+              },
+              {
+                "type": "progress",
+                "style": "pill",
+                "color": "#D9233F",
+                "track": "#55FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 58,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=spotify",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "YOUR SOUND",
+            "size": 11,
+            "color": "#8FE3A7",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "shape": "square",
+            "size": 0.68,
+            "corner": 16,
+            "shadow": true
+          },
+          {
+            "type": "text",
+            "text": "{title}",
+            "size": 25,
+            "color": "#FFFFFFFF",
+            "align": "center",
+            "weight": "bold"
+          },
+          {
+            "type": "text",
+            "text": "{artist}",
+            "size": 15,
+            "color": "#8FE3A7",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "visualizer",
+            "style": "bars",
+            "count": 20,
+            "height": 42,
+            "color": "#1DB954"
+          },
+          {
+            "type": "progress",
+            "style": "thin",
+            "color": "#1DB954",
+            "track": "#55FFFFFF",
+            "times": true
+          },
+          {
+            "type": "controls",
+            "size": 52,
+            "color": "#FFFFFFFF"
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=apple",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "cover",
+            "size": 0.68,
+            "corner": 30,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#AA4B2135",
+            "corner": 32,
+            "padding": 22,
+            "blocks": [
+              {
+                "type": "text",
+                "text": "NOW PLAYING",
+                "size": 10,
+                "color": "#FFB4CC",
+                "align": "center",
+                "weight": "medium"
+              },
+              {
+                "type": "title",
+                "size": 27,
+                "color": "#FFFFFFFF",
+                "weight": "bold"
+              },
+              {
+                "type": "artist",
+                "size": 15,
+                "color": "#FFB4CC"
+              },
+              {
+                "type": "progress",
+                "style": "line",
+                "color": "#FA4B7A",
+                "track": "#66FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 54,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=amazon",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "MUSIC • PLAYING",
+            "size": 11,
+            "color": "#8AE8F2",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "width": 320,
+            "height": 210,
+            "aspect": "3:2",
+            "corner": 18,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#B30B3544",
+            "corner": 18,
+            "padding": 18,
+            "blocks": [
+              {
+                "type": "title",
+                "size": 24,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "type": "artist",
+                "size": 15,
+                "color": "#8AE8F2"
+              },
+              {
+                "type": "progress",
+                "style": "thick",
+                "color": "#21B7D7",
+                "track": "#55FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 52,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=deezer",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "COLOR YOUR DAY",
+            "size": 11,
+            "color": "#FF7DAE",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "size": 0.65,
+            "corner": 22,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#B3251A3B",
+            "corner": 24,
+            "padding": 18,
+            "blocks": [
+              {
+                "type": "title",
+                "size": 25,
+                "color": "#FFFFFFFF"
+              },
+              {
+                "type": "artist",
+                "size": 14,
+                "color": "#FF7DAE"
+              },
+              {
+                "type": "visualizer",
+                "style": "dots",
+                "count": 18,
+                "height": 34,
+                "color": "#B94BFF"
+              },
+              {
+                "type": "progress",
+                "style": "pill",
+                "color": "#B94BFF",
+                "track": "#55FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 50,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=tidal",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "LISTEN / FOCUS",
+            "size": 10,
+            "color": "#AAB2B8",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "shape": "square",
+            "size": 0.78,
+            "corner": 4,
+            "shadow": false
+          },
+          {
+            "type": "title",
+            "size": 24,
+            "color": "#FFFFFFFF",
+            "weight": "bold"
+          },
+          {
+            "type": "artist",
+            "size": 14,
+            "color": "#AAB2B8"
+          },
+          {
+            "type": "progress",
+            "style": "line",
+            "color": "#F2F4F5",
+            "track": "#55FFFFFF",
+            "times": false
+          },
+          {
+            "type": "controls",
+            "size": 50,
+            "color": "#FFFFFFFF"
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=soundcloud",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "ON THE AIR",
+            "size": 11,
+            "color": "#FFB36E",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "width": 330,
+            "height": 185,
+            "aspect": "16:9",
+            "corner": 20,
+            "shadow": true
+          },
+          {
+            "type": "title",
+            "size": 23,
+            "color": "#FFFFFFFF"
+          },
+          {
+            "type": "artist",
+            "size": 14,
+            "color": "#FFB36E"
+          },
+          {
+            "type": "visualizer",
+            "style": "wave",
+            "count": 24,
+            "height": 56,
+            "color": "#FF6A1A"
+          },
+          {
+            "type": "progress",
+            "style": "pill",
+            "color": "#FF6A1A",
+            "track": "#66FFFFFF",
+            "times": true
+          },
+          {
+            "type": "controls",
+            "size": 52,
+            "color": "#FFFFFFFF"
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=qobuz",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "ALBUM / EDITION",
+            "size": 10,
+            "color": "#F0E6D3",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "size": 0.72,
+            "corner": 8,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#CC29251E",
+            "corner": 12,
+            "padding": 22,
+            "blocks": [
+              {
+                "type": "title",
+                "size": 26,
+                "color": "#FFFFFFFF",
+                "weight": "bold"
+              },
+              {
+                "type": "artist",
+                "size": 14,
+                "color": "#F0E6D3"
+              },
+              {
+                "type": "album",
+                "size": 13,
+                "color": "#F0E6D3"
+              },
+              {
+                "type": "progress",
+                "style": "thin",
+                "color": "#D5B77A",
+                "track": "#55FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 52,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home-ytmusic",
+      "title": "Home · YouTube Music",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=ytmusic",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#231014",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo YouTube Music inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-ytmusic",
+      "title": "Biblioteca · YouTube Music",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=ytmusic",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#231014",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-spotify",
+      "title": "Home · Spotify",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=spotify",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071B13",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Spotify inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-spotify",
+      "title": "Biblioteca · Spotify",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=spotify",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071B13",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-apple",
+      "title": "Home · Apple Music",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=apple",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#21111C",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Apple Music inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-apple",
+      "title": "Biblioteca · Apple Music",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=apple",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#21111C",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-amazon",
+      "title": "Home · Amazon Music",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=amazon",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071821",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Amazon Music inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-amazon",
+      "title": "Biblioteca · Amazon Music",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=amazon",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071821",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-deezer",
+      "title": "Home · Deezer",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=deezer",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#171125",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Deezer inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-deezer",
+      "title": "Biblioteca · Deezer",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=deezer",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#171125",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-tidal",
+      "title": "Home · TIDAL",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=tidal",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#080A0C",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo TIDAL inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-tidal",
+      "title": "Biblioteca · TIDAL",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=tidal",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#080A0C",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-soundcloud",
+      "title": "Home · SoundCloud",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=soundcloud",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#201309",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo SoundCloud inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-soundcloud",
+      "title": "Biblioteca · SoundCloud",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=soundcloud",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#201309",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-qobuz",
+      "title": "Home · Qobuz",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=qobuz",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#181511",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Qobuz inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-qobuz",
+      "title": "Biblioteca · Qobuz",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=qobuz",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#181511",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    }
+  ]
+}
