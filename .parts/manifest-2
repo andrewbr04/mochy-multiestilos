@@ -1,0 +1,273 @@
+         "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo YouTube Music inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-ytmusic",
+      "title": "Biblioteca · YouTube Music",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=ytmusic",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#231014",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-spotify",
+      "title": "Home · Spotify",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=spotify",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071B13",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Spotify inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-spotify",
+      "title": "Biblioteca · Spotify",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=spotify",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#071B13",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-apple",
+      "title": "Home · Apple Music",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=apple",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#21111C",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo Apple Music inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
