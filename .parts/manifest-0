@@ -1,0 +1,240 @@
+{
+  "id": "andrew-mochy-multiestilos",
+  "name": "Mochy Multiestilos",
+  "version": "1.0.0",
+  "description": "Oito temas coordenados para player, Home e Biblioteca; sem logotipos ou conteúdo de marca.",
+  "author": "Andrew",
+  "settings": [
+    {
+      "key": "theme",
+      "label": "Tema visual",
+      "description": "Uma escolha muda junto o player, a Home e a Biblioteca.",
+      "type": "select",
+      "default": "ytmusic",
+      "options": [
+        {
+          "value": "ytmusic",
+          "label": "YouTube Music inspired — Crimson",
+          "description": "Referência visual não oficial: YouTube Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "spotify",
+          "label": "Spotify inspired — Forest",
+          "description": "Referência visual não oficial: Spotify; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "apple",
+          "label": "Apple Music inspired — Rose",
+          "description": "Referência visual não oficial: Apple Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "amazon",
+          "label": "Amazon Music inspired — Azure",
+          "description": "Referência visual não oficial: Amazon Music; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "deezer",
+          "label": "Deezer inspired — Prism",
+          "description": "Referência visual não oficial: Deezer; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "tidal",
+          "label": "TIDAL inspired — Monochrome",
+          "description": "Referência visual não oficial: TIDAL; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "soundcloud",
+          "label": "SoundCloud inspired — Orange",
+          "description": "Referência visual não oficial: SoundCloud; sem logotipo ou arte de marca."
+        },
+        {
+          "value": "qobuz",
+          "label": "Qobuz inspired — Editorial",
+          "description": "Referência visual não oficial: Qobuz; sem logotipo ou arte de marca."
+        }
+      ]
+    }
+  ],
+  "player": {
+    "name": "Multiestilos",
+    "background": {
+      "type": "blurredCover",
+      "blur": 36,
+      "dim": 0.32
+    },
+    "padding": 24,
+    "align": "center",
+    "blocks": [
+      {
+        "type": "column",
+        "when": "theme=ytmusic",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "MIX / NOW PLAYING",
+            "size": 11,
+            "color": "#FF6678",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "size": 0.76,
+            "corner": 24,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#CC321B2A",
+            "corner": 28,
+            "padding": 20,
+            "blocks": [
+              {
+                "type": "title",
+                "size": 28,
+                "weight": "bold",
+                "color": "#FFFFFFFF"
+              },
+              {
+                "type": "artist",
+                "size": 16,
+                "color": "#FF6678"
+              },
+              {
+                "type": "progress",
+                "style": "pill",
+                "color": "#D9233F",
+                "track": "#55FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 58,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=spotify",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "YOUR SOUND",
+            "size": 11,
+            "color": "#8FE3A7",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "cover",
+            "shape": "square",
+            "size": 0.68,
+            "corner": 16,
+            "shadow": true
+          },
+          {
+            "type": "text",
+            "text": "{title}",
+            "size": 25,
+            "color": "#FFFFFFFF",
+            "align": "center",
+            "weight": "bold"
+          },
+          {
+            "type": "text",
+            "text": "{artist}",
+            "size": 15,
+            "color": "#8FE3A7",
+            "align": "center",
+            "weight": "medium"
+          },
+          {
+            "type": "visualizer",
+            "style": "bars",
+            "count": 20,
+            "height": 42,
+            "color": "#1DB954"
+          },
+          {
+            "type": "progress",
+            "style": "thin",
+            "color": "#1DB954",
+            "track": "#55FFFFFF",
+            "times": true
+          },
+          {
+            "type": "controls",
+            "size": 52,
+            "color": "#FFFFFFFF"
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=apple",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "cover",
+            "size": 0.68,
+            "corner": 30,
+            "shadow": true
+          },
+          {
+            "type": "box",
+            "fill": "#AA4B2135",
+            "corner": 32,
+            "padding": 22,
+            "blocks": [
+              {
+                "type": "text",
+                "text": "NOW PLAYING",
+                "size": 10,
+                "color": "#FFB4CC",
+                "align": "center",
+                "weight": "medium"
+              },
+              {
+                "type": "title",
+                "size": 27,
+                "color": "#FFFFFFFF",
+                "weight": "bold"
+              },
+              {
+                "type": "artist",
+                "size": 15,
+                "color": "#FFB4CC"
+              },
+              {
+                "type": "progress",
+                "style": "line",
+                "color": "#FA4B7A",
+                "track": "#66FFFFFF",
+                "times": true
+              },
+              {
+                "type": "controls",
+                "size": 54,
+                "color": "#FFFFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "column",
+        "when": "theme=amazon",
+        "gap": 16,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "MUSIC • PLAYING",
+            "size": 11,
+            "color": "#8AE8F2",
+            "align": "center",
+            "weight": "m
