@@ -1,0 +1,99 @@
+ "type": "text",
+          "text": "Estilo Qobuz inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-qobuz",
+      "title": "Biblioteca · Qobuz",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=qobuz",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#181511",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    }
+  ]
+}
