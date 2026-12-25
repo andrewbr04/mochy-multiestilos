@@ -1,0 +1,279 @@
+,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-tidal",
+      "title": "Home · TIDAL",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=tidal",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#080A0C",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo TIDAL inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-tidal",
+      "title": "Biblioteca · TIDAL",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=tidal",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#080A0C",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-soundcloud",
+      "title": "Home · SoundCloud",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=soundcloud",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#201309",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+          "type": "text",
+          "text": "Estilo SoundCloud inspirado • busca, reprodução e playlists do Mochy"
+        },
+        {
+          "type": "nowPlaying",
+          "glass": 18,
+          "corner": 26,
+          "showControls": true
+        },
+        {
+          "type": "searchBar",
+          "placeholder": "Buscar músicas, álbuns e artistas",
+          "glass": 18,
+          "corner": 24
+        },
+        {
+          "type": "playlists",
+          "source": "all",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 6,
+          "glass": 16,
+          "corner": 20
+        },
+        {
+          "type": "songs",
+          "source": "recent",
+          "layout": "list",
+          "limit": 12,
+          "searchable": false,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        }
+      ]
+    },
+    {
+      "id": "library-soundcloud",
+      "title": "Biblioteca · SoundCloud",
+      "subtitle": "Sua coleção Mochy, preservada e navegável",
+      "replaces": "library",
+      "when": "theme=soundcloud",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#201309",
+          "#FF111318"
+        ],
+        "gradient": "vertical"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua Biblioteca"
+        },
+        {
+          "type": "text",
+          "text": "Coleção e itens vivos do Mochy • toque em uma faixa para reproduzir"
+        },
+        {
+          "type": "playlists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 2,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "songs",
+          "source": "library",
+          "layout": "list",
+          "limit": 100,
+          "searchable": true,
+          "showMenu": true,
+          "glass": 14,
+          "corner": 16
+        },
+        {
+          "type": "albums",
+          "source": "library",
+          "layout": "row",
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        },
+        {
+          "type": "artists",
+          "source": "library",
+          "layout": "grid",
+          "columns": 3,
+          "limit": 50,
+          "glass": 16,
+          "corner": 18
+        }
+      ]
+    },
+    {
+      "id": "home-qobuz",
+      "title": "Home · Qobuz",
+      "subtitle": "Uma identidade visual, os seus dados reais",
+      "replaces": "home",
+      "when": "theme=qobuz",
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#181511",
+          "#FF111318"
+        ],
+        "gradient": "diagonal"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Sua música, no seu ritmo"
+        },
+        {
+         
